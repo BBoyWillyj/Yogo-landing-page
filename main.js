@@ -11,3 +11,8 @@ menuBtn.addEventListener("click", () => {
         isOpen ? "ri-close-line" : "ri-menu-4-line"
     );
 });
+
+navLinks.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuBtnIcon.setAttribute("class", "ri-menu-4-line");
+});

@@ -88,6 +88,45 @@ nav {
 }
 
 
-@media all (max-width = 500px) {
-    
+@media (width > 768px) {
+    nav{
+        position: static;
+        padding: 2rem 1rem 1rem;
+        max-width: var(--max-width);
+        margin-inline: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
 }
+
+.nav_header {
+    padding: 0;
+    background-color: transparent;
+}
+
+.nav_logo a img {
+    max-width: 125px;
+}
+
+.nav_logo .logo-dark {
+    display: flex;
+}
+
+.nav_logo .logo-white {
+    display: none;
+}
+
+.nav_menu_btn {
+    display: none;
+}
+
+.nav_links {
+    position: absolute;
+    width: fit-content;
+    padding: 0;
+    flex-direction: row;
+    background-color: transparent;
+    transform: none !important;
+}
+
